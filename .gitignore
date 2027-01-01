@@ -1,0 +1,14 @@
+# Archivos de uso local
+/Abrir app.cmd
+/.venv/
+/.vscode/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+/.streamlit/secrets.toml
+
+# Progreso y resultados de entrenamientos adicionales
+/datos/progreso_local.pt
+/datos/resultados_locales.zip
+/datos/*.tmp
