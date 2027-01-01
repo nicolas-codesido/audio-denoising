@@ -6,7 +6,9 @@
 
 ## Escuchar el resultado
 
-La [app de Streamlit](app/app.py) incluye 20 frases, cinco por intensidad de ruido. Para empezar, selecciona **Muy alto · Ejemplo 1**. Pulsa reproducir y alterna entre **Con ruido**, **Reconstrucción** y **Voz limpia**. Las tres pistas comparten la misma posición para que puedas comparar una palabra o una pausa.
+**[Escuchar los ejemplos en Streamlit](https://audio-denoising.streamlit.app/)**
+
+La [aplicación](app/app.py) incluye 20 frases, cinco por intensidad de ruido. Para empezar, selecciona **Muy alto · Ejemplo 1**. Pulsa reproducir y alterna entre **Con ruido**, **Reconstrucción** y **Voz limpia**. Las tres pistas comparten la misma posición para que puedas comparar una palabra o una pausa.
 
 Para abrir la app desde la raíz del proyecto con Python 3.12, ejecuta estos comandos.
 
