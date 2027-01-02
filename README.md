@@ -35,7 +35,7 @@ La SNR expresa la relación entre la potencia de la voz y la del ruido. Cada fra
 - Pearson y SI-SDR están relacionados matemáticamente en este cálculo. El STOI estima la inteligibilidad. Una prueba de escucha permitiría comprobar qué palabras se entienden mejor o peor.
 - Los 20 ejemplos de la app se eligieron cerca de la mejora mediana de cada grupo. El análisis incluye todas las frases, también las que empeoraron.
 
-## Reproducir el proyecto
+## Ejecutar en local
 
 ### Aplicación
 
@@ -70,6 +70,6 @@ Con `ENTRENAR = True`, el segundo notebook ejecuta [modelo.py](notebooks/modelo.
 
 Puedes reanudar desde `data/progreso_local.pt`. Si existe `data/resultados_locales.zip`, los notebooks 02 y 03 lo usan con preferencia. La app conserva los ejemplos originales.
 
-## Fuente de los datos
+## Datos y fuentes
 
 Cassia Valentini-Botinhao (2017). [Noisy speech database for training speech enhancement algorithms and TTS models, 2016](https://doi.org/10.7488/ds/2117). University of Edinburgh, CSTR. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Convertí los audios a 16 kHz y generé las reconstrucciones con la U-Net.
