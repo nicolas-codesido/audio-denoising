@@ -27,7 +27,7 @@ La mejora de correlación fue mayor en las grabaciones con más ruido. Con poco 
 | Moderado | 12,5 dB | 207 | 0,962 | 0,994 |
 | Bajo | 17,5 dB | 204 | 0,987 | 0,996 |
 
-La SNR expresa la relación entre la potencia de la voz y la del ruido. Cada frase pesa lo mismo en las medias. El [análisis por frase](03_resultados.ipynb) muestra la dispersión de los resultados en cada grupo.
+La SNR expresa la relación entre la potencia de la voz y la del ruido. Cada frase pesa lo mismo en las medias. El [análisis por frase](notebooks/03_resultados.ipynb) muestra la dispersión de los resultados en cada grupo.
 
 ## Limitaciones
 
@@ -56,19 +56,19 @@ Instala las dependencias del análisis en un entorno de Python 3.12.
 python -m pip install numpy==2.5.4 pandas==3.1.1 scipy==1.18.1 matplotlib==3.11.2 torch==2.15.0 ipykernel==7.4.0 ipython==9.18.1 "matplotlib-inline>=0.1.7" "requests>=2.31" fsspec==2026.9.0 pystoi==0.4.1
 ```
 
-Abre la carpeta en VS Code con las extensiones Python y Jupyter, selecciona ese entorno como kernel y ejecuta los notebooks en orden. Los dos primeros necesitan conexión para leer los ejemplos.
+Abre la carpeta en VS Code con las extensiones Python y Jupyter, selecciona ese entorno como kernel y ejecuta los archivos de [`notebooks/`](notebooks/) en orden. Los dos primeros necesitan conexión para leer los ejemplos.
 
-1. [Datos](01_datos.ipynb). Revisé 12.396 parejas de audio y separé las voces por persona. Usé 26 para entrenar, dos para validar y dos para la prueba.
-2. [Red neuronal](02_red_neuronal.ipynb). La U-Net aprende cuánto atenuar cada frecuencia a lo largo del tiempo. Elegí la época 13 por su menor error de validación.
-3. [Resultados](03_resultados.ipynb). Comparé las métricas por frase y agrupé las mejoras por intensidad de ruido.
+1. [Datos](notebooks/01_datos.ipynb). Revisé 12.396 parejas de audio y separé las voces por persona. Usé 26 para entrenar, dos para validar y dos para la prueba.
+2. [Red neuronal](notebooks/02_red_neuronal.ipynb). La U-Net aprende cuánto atenuar cada frecuencia a lo largo del tiempo. Elegí la época 13 por su menor error de validación.
+3. [Resultados](notebooks/03_resultados.ipynb). Comparé las métricas por frase y agrupé las mejoras por intensidad de ruido.
 
-Con `ENTRENAR = False` se usan los pesos, la curva de entrenamiento y las métricas de [resultados_voz.zip](datos/resultados_voz.zip), junto con los registros de [frases.csv](datos/frases.csv).
+Con `ENTRENAR = False` se usan los pesos, la curva de entrenamiento y las métricas de [resultados_voz.zip](data/resultados_voz.zip), junto con los registros de [frases.csv](data/frases.csv).
 
 ### Entrenamiento opcional
 
-Con `ENTRENAR = True`, el segundo notebook ejecuta [modelo.py](modelo.py) y lee los audios de [Hugging Face](https://huggingface.co/datasets/mrfakename/noisy-speech-files/tree/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3). Transfiere unos 5,6 GB y requiere unos 2,3 GB de RAM para los audios, además de la memoria de la red.
+Con `ENTRENAR = True`, el segundo notebook ejecuta [modelo.py](notebooks/modelo.py) y lee los audios de [Hugging Face](https://huggingface.co/datasets/mrfakename/noisy-speech-files/tree/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3). Transfiere unos 5,6 GB y requiere unos 2,3 GB de RAM para los audios, además de la memoria de la red.
 
-Puedes reanudar desde `datos/progreso_local.pt`. Si existe `datos/resultados_locales.zip`, los notebooks 02 y 03 lo usan con preferencia. La app conserva los ejemplos originales.
+Puedes reanudar desde `data/progreso_local.pt`. Si existe `data/resultados_locales.zip`, los notebooks 02 y 03 lo usan con preferencia. La app conserva los ejemplos originales.
 
 ## Fuente de los datos
 

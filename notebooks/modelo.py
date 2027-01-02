@@ -22,7 +22,9 @@ TAMANOS = {"clean_trainset_28spk": 2486057279, "noisy_trainset_28spk": 283020520
            "clean_testset": 154332064, "noisy_testset": 170578854}
 FS = 16000
 NIVELES = {2.5: "Muy alto", 7.5: "Alto", 12.5: "Moderado", 17.5: "Bajo"}
-DATOS = Path("datos")
+RAIZ = Path(__file__).resolve().parents[1]
+DATOS = RAIZ / "data"
+EJEMPLOS = RAIZ / "app" / "ejemplos.zip"
 PROGRESO = DATOS / "progreso_local.pt"
 LOCAL = DATOS / "resultados_locales.zip"
 

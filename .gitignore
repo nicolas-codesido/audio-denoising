@@ -9,6 +9,6 @@ __pycache__/
 /.streamlit/secrets.toml
 
 # Progreso y resultados de entrenamientos adicionales
-/datos/progreso_local.pt
-/datos/resultados_locales.zip
-/datos/*.tmp
+/data/progreso_local.pt
+/data/resultados_locales.zip
+/data/*.tmp
